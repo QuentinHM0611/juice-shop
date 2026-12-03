@@ -70,3 +70,8 @@ config/*.yml
 # Misc
 .playwright-mcp/
 cypress/screenshots/
+
+# Secrets
+.env
+.env.*
+!.env.example
